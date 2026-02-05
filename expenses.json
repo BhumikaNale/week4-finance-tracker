@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-02-04",
+        "amount": 11000.0,
+        "category": "Machinery",
+        "description": "NO"
+    },
+    {
+        "date": "2026-02-03",
+        "amount": 300000.0,
+        "category": "Transport",
+        "description": "Here the transport expenses show"
+    }
+]
